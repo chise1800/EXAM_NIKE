@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nike - Sign In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html">
+        <img src="img/logo.png" alt="Nike" class="logo">
+      </a>
+
+      <nav class="menu">
+        <a href="catalog.html">New & Featured</a>
+        <a href="catalog.html">Men</a>
+        <a href="catalog.html">Women</a>
+        <a href="catalog.html">Kids</a>
+        <a href="catalog.html">Sale</a>
+        <a href="catalog.html">SNKRS</a>
+      </nav>
+
+      <div class="tools">
+        <div class="search-bar">
+          <img src="img/Search.png" alt="Search">
+          <input type="text" placeholder="Search">
+        </div>
+        <a href="login.html"><img src="img/icon_heart.png" alt="Wishlist"></a>
+        <a href="login.html"><img src="img/icon_cart.png" alt="Cart"></a>
+      </div>
+
+      <button class="burger" onclick="document.querySelector('.menu').classList.toggle('open')">
+        <img src="img/menu.png" alt="Menu">
+      </button>
+    </div>
+  </header>
+
+  <main class="login-box">
+    <img src="img/logo.png" alt="Nike" class="logo">
+    <h1>YOUR ACCOUNT FOR EVERYTHING NIKE</h1>
+
+    <form>
+      <input type="email" placeholder="Email address" required>
+      <input type="password" placeholder="Password" required>
+
+      <div class="login-row">
+        <label><input type="checkbox" checked> Keep me signed in</label>
+        <a class="gray" href="">Forgotten your password?</a>
+      </div>
+
+      <p class="gray">
+        By logging in, you agree to Nike's <u>Privacy Policy</u> and <u>Terms of Use</u>.
+      </p>
+
+      <button class="btn-submit" type="submit">SIGN IN</button>
+
+      <p class="gray">Not a Member?
+        <a href="">
+          <u>Join Us.</u>
+        </a>
+      </p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="" class="white">Find a store</a>
+        <a href="" class="white">Become a member</a>
+        <a href="" class="white">Sign up for email</a>
+        <a href="" class="white">Send us feedback</a>
+        <a href="" class="white">Student discounts</a>
+      </div>
+      <div class="footer-col">
+        <h4>GET HELP</h4>
+        <a href="">Order Status</a>
+        <a href="">Delivery</a>
+        <a href="">Returns</a>
+        <a href="">Payment Options</a>
+        <a href="">Contact Us On Nike.com Inquiries</a>
+        <a href="">Contact Us On All Other Inquiries</a>
+      </div>
+      <div class="footer-col">
+        <h4>ABOUT NIKE</h4>
+        <a href="">News</a>
+        <a href="">Careers</a>
+        <a href="">Investors</a>
+        <a href="">Sustainability</a>
+      </div>
+      <div class="socials">
+        <a href=""><img src="img/icon_twitter.png" alt="Twitter"></a>
+        <a href=""><img src="img/icon_facebook.png" alt="Facebook"></a>
+        <a href=""><img src="img/icon_youtube.png" alt="YouTube"></a>
+        <a href=""><img src="img/icon_instagram.png" alt="Instagram"></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
